@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Skills added by Streamlit tooling (symlinks into .venv, not project-owned, don't commit)
+.claude/skills/developing-with-streamlit
+.agents/skills/developing-with-streamlit
